@@ -1,8 +1,10 @@
 # Mata Kilat: Jurus Skimming dan Scanning
 
+![Mata Kilat: Jurus Skimming dan Scanning](thumbnail.png)
+
 Gim edukasi Bahasa Indonesia tentang teknik membaca cepat. Bersama Tasi si tarsius, murid menguasai Jurus Sekilas (*skimming*) untuk menangkap isi umum bacaan dan Jurus Pindai (*scanning*) untuk menemukan informasi tertentu dengan cepat dan tepat.
 
-Mainkan: https://tretanjamal.github.io/mata-kilat/
+Mainkan: https://matakilat.klikajar.com/
 
 Berjalan di peramban, termasuk tanpa internet setelah diunduh. Kredit aset ada di [KREDIT.md](KREDIT.md).
 
